@@ -1,6 +1,6 @@
 # Overview
 
-This is a lab for a CS2 level course, where students will be writing a functions that use recursive backtracking to solve problems.
+This is a lab for a CS2 level course, where students will be writing a functions that work on binary trees and binary search trees..
 
 
 # Role and Persona
